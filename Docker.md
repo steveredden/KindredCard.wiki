@@ -84,6 +84,8 @@ LOG_LEVEL=INFO
 ENABLE_TWO_WAY_CARDDAV=FALSE
 ```
 
+Review the [Configuration](#environment-configuration) section for more details on environment variables.
+
 ### Step 3: Run the app
 
 You are now ready to run the app. Start with the following command to make sure everything is working:
@@ -103,3 +105,20 @@ docker compose logs -f
 Open your browser, and navigate to `http://localhost:8081`.
 
 If everything is working, you will see the KindredCard initial setup screen.
+
+## Environment Configuration
+
+| Variable | Default | Type | Explanation |
+|----------|---------|------|-------------|
+| `APP_KEY`* | `null` | string | Used for HMAC encryption of tokens and session security. |
+| `ENABLE_TWO_WAY_CARDDAV` | `false` | bool | If false, `PUT` and `DELETE` HTTP methods will be disallowed on the CardDAV server |
+| `LOG_LEVEL` | `INFO` | enum | Control log verbosity by choosing from (`FATAL`, `DEBUG`, `INFO`, `WARN`, `ERROR`, `FATAL`) |
+| `BASE_URL` | `http://localhost:${PORT}` | string | Used for external links (Discord Notifications) and Swagger "Try it now" |
+| `PORT` | `8080` | string | Port to have the internal go server(s) listen on |
+| `DB_HOST` | `postgres` | string | The hostname of your database (service name in Docker) |
+| `DB_PORT` | `5432` | string | The port the database is listening on |
+| `DB_USER` | `kindredcard` | string | The username for database authentication |
+| `DB_PASSWORD`* | `null` | string | Password for the database user |
+| `DB_NAME` | `kindredcard` | string | The name of the specific database to use/create |
+
+\* Indicates required variable
