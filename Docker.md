@@ -122,3 +122,8 @@ If everything is working, you will see the KindredCard initial setup screen.
 | `DB_NAME` | `kindredcard` | string | The name of the specific database to use/create |
 
 \* Indicates required variable
+
+
+## Other Example Compose Stacks
+
+A [pangolin-example-docker-compose.yml](https://github.com/steveredden/KindredCard/blob/06faaac602f1348e404f5403215dcdceb710f5e1/docker/pangolin-example-docker-compose.yml) is available.  This compose yml is used in conjunction with a [Pangolin Reverse Proxy](./Reverse%20Proxy.md)
