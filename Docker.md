@@ -89,10 +89,16 @@ ENABLE_TWO_WAY_CARDDAV=FALSE
 You are now ready to run the app. Start with the following command to make sure everything is working:
 
 ```bash
-docker compose up
+docker compose up -d
 ```
 
-This will pull the Docker image and start the app. You will see logs in your terminal.
+This will pull the Docker image and start the app. 
+
+If you wish to observe the startup logs, you can also execute:
+
+```bash
+docker compose logs -f
+```
 
 Open your browser, and navigate to `http://localhost:8081`.
 
