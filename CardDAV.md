@@ -17,7 +17,7 @@ See [RFC 6350](https://datatracker.ietf.org/doc/html/rfc6350) and [RFC 6352](htt
    * **Description:** KindredCard
 
 Example Screenshot:  
-<img src="assets/images/iosCardDAV.jpg" width="33%">
+<img src="assets/images/iosCardDAV.jpg" width="85%">
 
 ## Android Setup Instructions
 
