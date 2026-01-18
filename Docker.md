@@ -1,0 +1,99 @@
+# Self-Hosting KindredCard with Docker
+
+## Prerequisites
+
+You can use [Docker](https://www.docker.com) and [docker-compose](https://docs.docker.com/compose/) to pull or build and run a KindredCard image, complete with a self-contained PostgreSQL database. This has the nice properties that you don't have to install lots of software directly onto your system, and you can be up and running quickly with a known working environment.
+
+For any help about how to install Docker, see their [documentation](https://docs.docker.com/get-docker/).
+
+## Installation
+
+### Step 1: Configure Docker Compose file and environment
+
+#### Create a directory for your app to run
+
+Open your terminal and create a directory where your app will run. Below is an example command with a recommended directory:
+
+```bash
+# Create a directory on your computer for Docker files (name whatever you'd like)
+mkdir -p ~/KindredCard
+
+# Once created, navigate your current working directory to the new folder
+cd ~/KindredCard
+```
+
+#### Copy the sample Docker Compose file
+
+Make sure you are in the directory you just created and run the following command:
+
+```bash
+# Download the sample compose.yml file from the Github repository
+curl -o docker-compose.yml https://raw.githubusercontent.com/steveredden/KindredCard/main/docker/docker-compose.yml
+```
+
+This command will do the following:
+
+1. Fetch the sample docker compose file from the public Github repository
+2. Creates a file in your current directory called `docker-compose.yml` with the contents of the example file
+
+At this point, the only file in your current working directory should be `docker-compose.yml`.
+
+### Step 3 : Configure your environment
+
+In order to configure the app, you will need to create a file called `.env`, which is where Docker will read environment variables from.
+
+To do this, run the following command:
+
+```bash
+touch .env
+```
+
+Alternatively, retrieve the `.env.example` file with the following command:
+
+```bash
+# Download the sample compose.yml file from the Github repository
+curl -o .env https://raw.githubusercontent.com/steveredden/KindredCard/main/docker/.env.example
+```
+
+#### Generate the app secret key
+
+The app requires an environment variable called `APP_KEY` to run.
+
+We will first need to generate this in the terminal. If you have `openssl` installed on your computer, you can generate it with the following command:
+
+```bash
+openssl rand -base64 32
+```
+
+Once you have generated a key, save it and move on to the next step.
+
+#### Fill in your environment file
+
+Open the file named `.env` that we created in a prior step using your favorite text editor.
+
+Update this file's keys with appropriate values, example:
+
+```txt
+APP_KEY="replacemewiththegeneratedstringfromthepriorstep"
+DB_PASSWORD="replacemewithyourdesireddatabasepassword"
+
+DB_USER=kindredcard
+DB_NAME=kindredcard
+BASE_URL=https://kindredcard.mydomain.tld
+LOG_LEVEL=INFO
+ENABLE_TWO_WAY_CARDDAV=FALSE
+```
+
+### Step 4: Run the app
+
+You are now ready to run the app. Start with the following command to make sure everything is working:
+
+```bash
+docker compose up
+```
+
+This will pull the Docker image and start the app. You will see logs in your terminal.
+
+Open your browser, and navigate to `http://localhost:8080`.
+
+If everything is working, you will see the KindredCard initial setup screen.
