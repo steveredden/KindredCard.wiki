@@ -12,8 +12,8 @@ Navigate to the **API Tokens** tab of the **Settings** Page:
 
 Choose **Create Token** to give your token a recognizable name, and optionally an expiration date.
 
-[!IMPORTANT]
-Upon creation, the API Token string will only be shown once! Copy it and secure it!
+> [!IMPORTANT]
+> Upon creation, the API Token string will only be shown once! Copy it and secure it!
 
 The bottom of the page has instructions for how to use cURL, Python, and PowerShell - the primary take-away being:
 
