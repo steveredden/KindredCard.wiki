@@ -38,7 +38,7 @@ This command will do the following:
 
 At this point, the only file in your current working directory should be `docker-compose.yml`.
 
-### Step 3 : Configure your environment
+### Step 2 : Configure your environment
 
 In order to configure the app, you will need to create a file called `.env`, which is where Docker will read environment variables from.
 
@@ -84,7 +84,7 @@ LOG_LEVEL=INFO
 ENABLE_TWO_WAY_CARDDAV=FALSE
 ```
 
-### Step 4: Run the app
+### Step 3: Run the app
 
 You are now ready to run the app. Start with the following command to make sure everything is working:
 
@@ -94,6 +94,6 @@ docker compose up
 
 This will pull the Docker image and start the app. You will see logs in your terminal.
 
-Open your browser, and navigate to `http://localhost:8080`.
+Open your browser, and navigate to `http://localhost:8081`.
 
 If everything is working, you will see the KindredCard initial setup screen.
