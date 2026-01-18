@@ -21,4 +21,4 @@ Example Screenshot:
 
 ## Android Setup Instructions
 
-NYI
+_Not Yet Tested_
