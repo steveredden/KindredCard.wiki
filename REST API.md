@@ -17,7 +17,7 @@ Choose **Create Token** to give your token a recognizable name, and optionally a
 
 The bottom of the page has instructions for how to use cURL, Python, and PowerShell - the primary take-away being:
 
-> Include the API Token string as the value to a `session` key in your HTTP Request's headers
+**"Include the API Token string as the value to a `session` key in your HTTP Request's headers"**
 
 ## Swagger
 
