@@ -8,7 +8,10 @@ Navigate to the **Events** Page:
 
 <img src="https://github.com/steveredden/KindredCard/wiki/assets/images/events.png"/>
 
-Review your contacts' important events, and consider notifying yourself of them with [Discord Webhooks](./Discord%20Notifications.md)
+Review your contacts' important events, and consider notifying yourself of them with
+* [Discord Webhooks](https://github.com/steveredden/KindredCard/wiki/Notifications#discord-prerequisites)
+or
+* [SMTP Notifications](https://github.com/steveredden/KindredCard/wiki/Notifications#smtp-prerequisites)
 
 ## Adding Events
 

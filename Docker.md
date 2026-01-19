@@ -133,4 +133,4 @@ If everything is working, you will see the KindredCard initial setup screen.
 
 The default example compose: [docker-compose.yml](https://github.com/steveredden/KindredCard/blob/main/docker/docker-compose.yml)
 
-A [pangolin-example-docker-compose.yml](https://github.com/steveredden/KindredCard/blob/06faaac602f1348e404f5403215dcdceb710f5e1/docker/pangolin-example-docker-compose.yml) is available.  This compose yml is used in conjunction with a [Pangolin Reverse Proxy](./Reverse%20Proxy.md)
+A [pangolin-example-docker-compose.yml](https://github.com/steveredden/KindredCard/blob/06faaac602f1348e404f5403215dcdceb710f5e1/docker/pangolin-example-docker-compose.yml) is available.  This compose yml is used in conjunction with a [Pangolin Reverse Proxy](https://github.com/steveredden/KindredCard/wiki/Reverse-Proxy)
