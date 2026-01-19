@@ -1,0 +1,25 @@
+# Contact Utilities
+
+Accessed from the **Settings** > **Contacts** tab, various Utilities help manage the hygiene of your contacts
+
+<img src="https://github.com/steveredden/KindredCard/wiki/assets/images/contact-utils.png"/>
+
+## Utility: Assign Genders
+
+Managing your contacts' genders is easily accomplished with a "Tinder"-style interface:
+
+<img src="https://github.com/steveredden/KindredCard/wiki/assets/images/util-gender.png"/>
+
+The Utility grabs up to `50` contacts that do not have a Gender assigned, and will loop through them.
+
+If you reach the end you can come back later or refresh for the next ~50!
+
+## Utility: Format Phone Numbers
+
+If you would like to standardize the format of your contacts' phone numbers, this Utility can help!
+
+<img src="https://github.com/steveredden/KindredCard/wiki/assets/images/util-phone.png"/>
+
+Choose your desired format and a batch of up to `50` phone numbers will be previewed to you, and you can decide to update the format.
+
+The batch is comprised of the [least-recently formatted phone numbers](https://github.com/steveredden/KindredCard/blob/cd9e865a0f8d9d8524169c65245acbfe118580d5/internal/db/utilities.go#L59), so if you change your mind on what format you'd like, you can run it again!
