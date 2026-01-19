@@ -113,17 +113,24 @@ If everything is working, you will see the KindredCard initial setup screen.
 | `APP_KEY`* | `null` | string | Used for HMAC encryption of tokens and session security. |
 | `ENABLE_TWO_WAY_CARDDAV` | `false` | bool | If false, `PUT` and `DELETE` HTTP methods will be disallowed on the CardDAV server |
 | `LOG_LEVEL` | `INFO` | enum | Control log verbosity by choosing from (`FATAL`, `DEBUG`, `INFO`, `WARN`, `ERROR`, `FATAL`) |
-| `BASE_URL` | `http://localhost:${PORT}` | string | Used for external links (Discord Notifications) and Swagger "Try it now" |
 | `PORT` | `8080` | string | Port to have the internal go server(s) listen on |
+| `BASE_URL` | `http://localhost:${PORT}` | string | Used for external links (within SMTP/Discord Notifications/Swagger) |
 | `DB_HOST` | `postgres` | string | The hostname of your database (service name in Docker) |
 | `DB_PORT` | `5432` | string | The port the database is listening on |
 | `DB_USER` | `kindredcard` | string | The username for database authentication |
 | `DB_PASSWORD`* | `null` | string | Password for the database user |
 | `DB_NAME` | `kindredcard` | string | The name of the specific database to use/create |
+| `SMTP_HOST`◇ | `null` | string | SMTP Server Name or IP (e.g., `smtp.gmail.com`)
+| `SMTP_PORT`◇ | `null` | string | SMTP Server Port (e.g., `587`)
+| `SMTP_USER`◇ | `null` | string | SMTP Username
+| `SMTP_PASS`◇ | `null` | string | SMTP Password
+| `SMTP_FROM`◇ | `null` | string | SMTP From: Address (e.g., `KindredCard <myname@lab.tld>`)
 
-\* Indicates required variable
-
+\* Indicates required variable \
+◇ Indicates required if using SMTP Notifications
 
 ## Other Example Compose Stacks
+
+The default example compose: [docker-compose.yml](https://github.com/steveredden/KindredCard/blob/main/docker/docker-compose.yml)
 
 A [pangolin-example-docker-compose.yml](https://github.com/steveredden/KindredCard/blob/06faaac602f1348e404f5403215dcdceb710f5e1/docker/pangolin-example-docker-compose.yml) is available.  This compose yml is used in conjunction with a [Pangolin Reverse Proxy](./Reverse%20Proxy.md)
