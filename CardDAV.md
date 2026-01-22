@@ -17,7 +17,15 @@ See [RFC 6350](https://datatracker.ietf.org/doc/html/rfc6350) and [RFC 6352](htt
    * **Description:** KindredCard
 
 Example Screenshot:  
-<img src="assets/images/iosCardDAV.jpg" width="85%">
+<img src="https://github.com/steveredden/KindredCard/wiki/assets/images/iosCardDAV.jpg" width="65%">
+
+## Apple iOS: Export All Contacts
+
+1. From within the _Contacts_ app, go to the root menu.
+1. Long-hold the **All Contacts** banner and choose **Export**
+<br>&nbsp; &nbsp; <img src="https://github.com/steveredden/KindredCard/wiki/assets/images/iosExportAll.jpg" width="55%">
+1. Choose **Select All Fields** at the bottom then the _Checkmark_ in the top right
+1. Choose a destination for yourself (e.g., email to yourself)
 
 ## Android Setup Instructions
 
