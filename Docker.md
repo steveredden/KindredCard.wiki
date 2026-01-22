@@ -120,14 +120,17 @@ If everything is working, you will see the KindredCard initial setup screen.
 | `DB_USER` | `kindredcard` | string | The username for database authentication |
 | `DB_PASSWORD`* | `null` | string | Password for the database user |
 | `DB_NAME` | `kindredcard` | string | The name of the specific database to use/create |
-| `SMTP_HOST`◇ | `null` | string | SMTP Server Name or IP (e.g., `smtp.gmail.com`)
-| `SMTP_PORT`◇ | `null` | string | SMTP Server Port (e.g., `587`)
-| `SMTP_USER`◇ | `null` | string | SMTP Username
-| `SMTP_PASS`◇ | `null` | string | SMTP Password
-| `SMTP_FROM`◇ | `null` | string | SMTP From: Address (e.g., `KindredCard <myname@lab.tld>`)
+| `SMTP_HOST`◇ | `null` | string | SMTP Server Name or IP (e.g., `smtp.gmail.com`) |
+| `SMTP_PORT`◇ | `null` | string | SMTP Server Port (e.g., `587`) |
+| `SMTP_USER`◇ | `null` | string | SMTP Username |
+| `SMTP_PASS`◇ | `null` | string | SMTP Password |
+| `SMTP_FROM`◇ | `null` | string | SMTP From: Address (e.g., `KindredCard <myname@lab.tld>`) |
+| `IMMICH_URL`° | `null` | string | Immich scheme and host (e.g., `https://immich.lab`) |
+| `IMMICH_KEY`° | `null` | string | Immich API Key |
 
-\* Indicates required variable \
-◇ Indicates required if using SMTP Notifications
+\* &nbsp;Indicates required environment variable \
+◇ Indicates required if using [SMTP Notifications](https://github.com/steveredden/KindredCard/wiki/Notifications#smtp-prerequisites) \
+° &nbsp; Indicates required if using the [Immich Integration](https://github.com/steveredden/KindredCard/wiki/Immich-Integration)
 
 ## Other Example Compose Stacks
 
