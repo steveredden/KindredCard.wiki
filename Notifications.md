@@ -14,15 +14,13 @@ Feel free to use these icons for your integration's avatar:
 
 [Icons](https://github.com/steveredden/KindredCard/tree/6c8a7f73a223e73eb798334a77b53b503f728dca/web/static/img):
 
-<div style="height: 100px; overflow-y: auto; border: 1px solid #ccc;">
-<table style="margin: 0;"><tr>
+<table><tr style="height: 150px;">
    <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-favicon-16x16.png" alt="16x16"/></td>
    <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-favicon-32x32.png" alt="32x32"/></td>
    <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-apple-touch-icon.png" alt="180x180"/></td>
    <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-android-chrome-192x192.png" alt="192x192"/></td>
    <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-android-chrome-512x512.png" alt="512x512"/></td>
 </tr></table>
-</div>
 
 ## Discord Workflow
 
