@@ -54,10 +54,22 @@ The following **Controls** are available:
 * If Immich has a birthday set for a match, you can import that birthday to _KindredCard_
 * You can unlink the identities if desired
 
-## Technical Details
+## Technical Details & Tips
+
+### The Technical Link
 
 Linking a _KindredCard_ contact and an Immich Person creates a new `immich` -type URL on the contact record:
 
 <img src="https://github.com/steveredden/KindredCard/wiki/assets/images/immich-uri.png"/>
 
 Unlinking removes this URL
+
+### Setting Featured Photo
+
+This is an opportunity to review your `Featured Photo` for each Immich Person!
+
+From the Person's page, at the top right, **Selec featured photo** to update the avatar.
+
+<img src="https://github.com/steveredden/KindredCard/wiki/assets/images/immich-featured-photo.png"/>
+
+Now you can use the _KindredCard_ Immich Integration to set the new photo!
