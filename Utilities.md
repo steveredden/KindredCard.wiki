@@ -4,6 +4,10 @@ Accessed from the **Settings** > **Contacts** tab, various Utilities help manage
 
 <img src="https://github.com/steveredden/KindredCard/wiki/assets/images/contact-utils.png"/>
 
+## Seeding Data
+
+A dummy [.vcf file is available here](https://github.com/steveredden/KindredCard/blob/55755d1a4a6500fdc6b19b5b6e0fae0875d3a577/seed/kindredcard-demo-data.vcf) - which you can import into your KindredCard environment to test utilities.
+
 ## Utility: Assign Genders
 
 Managing your contacts' genders is easily accomplished with a "Tinder"-style interface:
