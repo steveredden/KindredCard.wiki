@@ -12,15 +12,34 @@ For explicit instrutions, visit the [support.discord.com](https://support.discor
 
 Feel free to use these icons for your integration's avatar:
 
-[Icons](https://github.com/steveredden/KindredCard/tree/6c8a7f73a223e73eb798334a77b53b503f728dca/web/static/img):
-
-<table><tr style="height: 150px;">
-   <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-favicon-16x16.png" alt="16x16"/></td>
-   <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-favicon-32x32.png" alt="32x32"/></td>
-   <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-apple-touch-icon.png" alt="180x180"/></td>
-   <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-android-chrome-192x192.png" alt="192x192"/></td>
-   <td><img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-android-chrome-512x512.png" alt="512x512"/></td>
-</tr></table>
+<details>
+  <summary><b>View Branding Assets (Favicons & Icons)</b></summary>
+  <br>
+  <table>
+    <tr>
+       <td align="center" valign="bottom">
+         <img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-favicon-16x16.png" height="32" alt="16x16"/><br>
+         <sub>16x16</sub>
+       </td>
+       <td align="center" valign="bottom">
+         <img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-favicon-32x32.png" height="32" alt="32x32"/><br>
+         <sub>32x32</sub>
+       </td>
+       <td align="center" valign="bottom">
+         <img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-apple-touch-icon.png" height="64" alt="180x180"/><br>
+         <sub>180x180</sub>
+       </td>
+       <td align="center" valign="bottom">
+         <img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-android-chrome-192x192.png" height="64" alt="192x192"/><br>
+         <sub>192x192</sub>
+       </td>
+       <td align="center" valign="bottom">
+         <img src="https://github.com/steveredden/KindredCard/wiki/assets/branding/kc-android-chrome-512x512.png" height="64" alt="512x512"/><br>
+         <sub>512x512</sub>
+       </td>
+    </tr>
+  </table>
+</details>
 
 ## Discord Workflow
 
