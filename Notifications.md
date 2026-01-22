@@ -10,7 +10,7 @@ Generate a webhook integration in your personal Discord server
 
 For explicit instrutions, visit the [support.discord.com](https://support.discord.com/hc/en-us/articles/228383668-Intro-to-Webhooks) article
 
-Feel free to use these icons for your integration's avatar:
+Feel free to use these icons for your integration's avatar (use 192x192):
 
 <details>
   <summary><b>View Branding Assets (Favicons & Icons)</b></summary>
