@@ -124,7 +124,7 @@ If everything is working, you will see the KindredCard initial setup screen.
 | `SMTP_PORT`◇ | `null` | string | SMTP Server Port (e.g., `587`) |
 | `SMTP_USER`◇ | `null` | string | SMTP Username |
 | `SMTP_PASS`◇ | `null` | string | SMTP Password |
-| `SMTP_FROM`◇ | `null` | string | SMTP From: Address (e.g., `KindredCard`) |
+| `SMTP_FROM`◇ | `null` | string | SMTP From: Address (e.g., `KindredCard <myname@gmail.com>`) |
 | `IMMICH_URL`° | `null` | string | Immich scheme and host (e.g., `https://immich.lab`) |
 | `IMMICH_KEY`° | `null` | string | Immich API Key |
 
