@@ -1,6 +1,6 @@
-# Reverse Proxy
+# Reverse Proxy / Tunneling
 
-Recommendations for using a Reverse Proxy, specifically [Pangolin](https://docs.pangolin.net/)
+Recommendations for using a Reverse Proxy, specifically [Pangolin](https://docs.pangolin.net/) (uses Traefik)
 
 ## Pangolin
 
