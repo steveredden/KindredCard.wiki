@@ -95,7 +95,7 @@ SMTP_HOST=smtp.gmail.com
 SMTP_PORT=587
 SMTP_USER=myname@gmail.com
 SMTP_PASS=abcdefghijklmnop
-SMTP_FROM="KindredCard"
+SMTP_FROM="KindredCard <myname@gmail.com>"
 ```
 
 ## Email Workflow
